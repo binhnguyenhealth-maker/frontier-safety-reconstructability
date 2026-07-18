@@ -2,9 +2,11 @@
 
 ## Current status
 
-**CONDITIONAL GO**
+**GO FOR RELEASE WITH DISCLOSED REVIEW LIMITATION**
 
 The project now has a source-linked result beyond a redline summary: a determinate change in the mandatory off-cycle public model-risk analysis trigger when the same Opus 4.7 public evidence is applied across RSP versions.
+
+On 2026-07-18, the applicant explicitly elected to rely on a secondary GLM-5.2 audit rather than complete a separate personal row review. The audit supported the headline. This does not constitute independent human validation; independent human coding remains funded work.
 
 ## What the pilot found
 
@@ -33,11 +35,9 @@ These changes are secondary and are not counted as model-capability reclassifica
 
 ## Remaining submission gates
 
-1. Applicant reviews all 15 evidence-linked contrasts against the exact excerpts.
-2. The review leaves at least 12 of 15 core classifications intact and does not reverse the 8/0/3/1 capability result or the 2/1 reporting-trigger result.
-3. Confirm the recorded 16-source hash validation remains reproducible from `source_manifest_hashed.csv` and `HASH_REPORT.md`.
-4. Write the two required human-only application fields.
-5. Confirm every public repository link works while signed out.
+1. Confirm whether any parallel-funding application requires disclosure.
+2. The applicant personally reviews and accepts the portal's publication-consent statement.
+3. The applicant performs the final submission action.
 
 ## Automatic no-go
 
@@ -45,6 +45,6 @@ Do not submit if source review removes the reporting-trigger reclassification, l
 
 ## Recommended request
 
-- Minimum viable request: **$13,500**
-- Ideal scope: **$19,500**
+- Minimum viable request: **$15,000**
+- Ideal scope: **$20,000**
 - One amount only: **$15,000**

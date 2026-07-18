@@ -2,7 +2,7 @@
 
 **A cross-version audit of Anthropic's Responsible Scaling Policy, versions 3.1–3.4**
 
-> **Status:** Preliminary, primary-coded pilot. Applicant review is pending. Independent coding is funded work unless a real independent coder completes it before the study proceeds.
+> **Status:** Preliminary, primary-coded pilot. On 2026-07-18, the applicant elected to rely on a secondary GLM-5.2 audit rather than complete a separate personal row review. The audit supported the headline. This is not independent human validation; independent human coding remains funded work.
 
 ## Result card
 

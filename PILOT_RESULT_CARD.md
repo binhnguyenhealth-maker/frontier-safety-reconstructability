@@ -42,6 +42,6 @@ The coding reproduces Anthropic's published current determinations for Opus 4.7:
 
 ## Status
 
-**Conditional GO pending applicant review of the 15 evidence-linked contrasts.**
+**GO FOR RELEASE WITH DISCLOSED REVIEW LIMITATION.**
 
-The 16-source local hash gate is complete. The pilot remains primary-coded; independent coding is a funded deliverable unless completed before submission.
+The 16-source local hash gate is complete. The applicant explicitly elected to rely on a secondary GLM-5.2 audit, which supported the headline, rather than complete a separate personal row review. The pilot remains primary-coded; no independent human coding has been completed, and independent human coding remains a funded deliverable.
