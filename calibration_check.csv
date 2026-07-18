@@ -1,0 +1,4 @@
+calibration_id,rule_id,policy_version,published_determination,reconstructed_determination,match,source
+CAL01,RF01,3.4,CB-1 crossed / deployed under CB-1,crossed,yes,"Anthropic Transparency Hub, Opus 4.7"
+CAL02,RF02,3.4,CB-2 not passed,not_crossed,yes,"Anthropic Transparency Hub, Opus 4.7"
+CAL03,RF03,3.4,autonomy threat model 1 applicable,applicable,yes,"Anthropic Transparency Hub, Opus 4.7"

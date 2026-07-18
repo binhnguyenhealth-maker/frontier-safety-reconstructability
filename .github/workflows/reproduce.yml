@@ -1,0 +1,45 @@
+name: Reproduce pilot
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Reproduce analysis
+        run: python analysis.py
+
+      - name: Verify semantic results
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          actual = json.loads(Path("pilot_summary.json").read_text(encoding="utf-8"))
+          expected = {
+              "capability": {"stable": 8, "changed": 0, "indeterminate": 3, "incomparable": 1},
+              "reporting_trigger": {"stable": 2, "changed": 1, "indeterminate": 0, "incomparable": 0},
+              "procedure": {"stable": 12, "changed": 6, "indeterminate": 0, "incomparable": 0},
+          }
+          assert actual["modules"] == expected, (actual["modules"], expected)
+          assert actual["headline"] == "One reporting-trigger reclassification; no capability-threshold flip."
+          print("Semantic pilot counts and headline verified.")
+          PY

@@ -1,0 +1,28 @@
+{
+  "rule_families": 11,
+  "version_cells": 44,
+  "adjacent_version_contrasts": 33,
+  "modules": {
+    "capability": {
+      "stable": 8,
+      "changed": 0,
+      "indeterminate": 3,
+      "incomparable": 1
+    },
+    "reporting_trigger": {
+      "stable": 2,
+      "changed": 1,
+      "indeterminate": 0,
+      "incomparable": 0
+    },
+    "procedure": {
+      "stable": 12,
+      "changed": 6,
+      "indeterminate": 0,
+      "incomparable": 0
+    }
+  },
+  "headline": "One reporting-trigger reclassification; no capability-threshold flip.",
+  "capability_nonreconstructable_or_incomparable": 4,
+  "capability_total": 12
+}
